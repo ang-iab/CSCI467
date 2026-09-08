@@ -7,13 +7,13 @@ import numpy as np
 def f(x, u, v):
     """Compute f(x) using the given values of u and v."""
     ### BEGIN_SOLUTION 4a
-    raise NotImplementedError
+    return -np.dot(u, x) + np.sum((x - v)**2)
     ### END_SOLUTION 4a
 
 def grad_f(x, u, v):
     """Compute gradient of f(x) using the given values of u and v."""
     ### BEGIN_SOLUTION 4c
-    raise NotImplementedError
+    return -u + 2*(x - v)
     ### END_SOLUTION 4c
 
 
@@ -21,7 +21,12 @@ def find_optimum(u, v, learning_rate=1e-1, num_iters=100):
     """Find the x that minimizes f(x) given values of u and v."""
     dim = u.shape[0]  # Dimension of u
     ### BEGIN_SOLUTION 4d
-    raise NotImplementedError
+    x = np.zeros(dim)
+
+    for i in range(num_iters):
+        x -= learning_rate * grad_f(x, u, v)
+
+    return x
     ### END_SOLUTION 4d
 
 def run_gradient_descent(u, v):
