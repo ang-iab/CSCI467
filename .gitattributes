@@ -1,0 +1,2 @@
+hw2/q3_neuralnets/q3_data.npy filter=lfs diff=lfs merge=lfs -text
+hw4/q1_wordvec/vectors.npy filter=lfs diff=lfs merge=lfs -text

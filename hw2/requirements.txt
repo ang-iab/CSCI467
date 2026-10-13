@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+imageio
+matplotlib
+numpy==1.23.4
+tqdm
+torch==1.13.1
+torchaudio
+torchvision
+scipy
