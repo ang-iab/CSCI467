@@ -1,0 +1,6 @@
+matplotlib
+Pillow
+numpy==1.23.4
+scikit-learn
+scipy
+tqdm
